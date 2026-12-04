@@ -1,10 +1,10 @@
 {
- "at": "2026-12-04T02:29:16.197Z",
+ "at": "2026-12-04T11:45:54.294Z",
  "base": "https://bfep.space",
- "secs": 1944,
+ "secs": 1900,
  "checks": 42,
- "failed": 0,
- "ok": true,
+ "failed": 1,
+ "ok": false,
  "results": [
   {
    "part": "Главная",
@@ -27,8 +27,8 @@
     "en"
    ],
    "notes": [
-    "автопрохождение дошло до s-reveal, итоги открыты вручную",
-    "экраны: s-setup → s-hand → s-play → s-theme → s-reveal; звуков: 719"
+    "автопрохождение дошло до s-board, итоги открыты вручную",
+    "экраны: s-setup → s-hand → s-play → s-reveal → s-theme → s-board; звуков: 762"
    ]
   },
   {
@@ -41,8 +41,8 @@
     "en"
    ],
    "notes": [
-    "автопрохождение дошло до s-board, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-hand → s-qr → s-card → s-board; звуков: 647"
+    "автопрохождение дошло до s-qr, итоги открыты вручную",
+    "экраны: s-settings → s-home → s-setup → s-hand → s-card → s-board → s-qr; звуков: 631"
    ]
   },
   {
@@ -69,8 +69,8 @@
     "en"
    ],
    "notes": [
-    "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-card → s-noms → s-home; звуков: 865"
+    "автопрохождение дошло до s-noms, итоги открыты вручную",
+    "экраны: s-setup → s-card → s-home → s-settings → s-noms; звуков: 276"
    ]
   },
   {
@@ -83,16 +83,20 @@
     "en"
    ],
    "notes": [
-    "автопрохождение дошло до s-noms, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home → s-noms; звуков: 707"
+    "автопрохождение дошло до s-settings, итоги открыты вручную",
+    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick → s-settings; звуков: 491"
    ]
   },
   {
    "part": "/app/ (BEEZOO Space)",
    "lang": "en",
    "errors": [],
-   "bad": [],
-   "fail": [],
+   "bad": [
+    "503 /app/games/bluff.html?hub=1"
+   ],
+   "fail": [
+    "/app/ (BEEZOO Space): не загрузилось 503 /app/games/bluff.html?hub=1"
+   ],
    "sent": [],
    "notes": [
     "открыто карточек: 25"
@@ -120,7 +124,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-reveal, итоги открыты вручную",
-    "экраны: s-setup → s-theme → s-hand → s-play → s-reveal; звуков: 784"
+    "экраны: s-setup → s-theme → s-board → s-hand → s-play → s-reveal; звуков: 715"
    ]
   },
   {
@@ -134,7 +138,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-board, итоги открыты вручную",
-    "экраны: s-setup → s-hand → s-qr → s-card → s-home → s-board; звуков: 719"
+    "экраны: s-setup → s-home → s-hand → s-card → s-talk → s-board; звуков: 711"
    ]
   },
   {
@@ -148,7 +152,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-play, итоги открыты вручную",
-    "экраны: s-play; звуков: 462"
+    "экраны: s-stats → s-home → s-settings → s-play; звуков: 503"
    ]
   },
   {
@@ -162,7 +166,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-noms, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-card → s-noms; звуков: 855"
+    "экраны: s-setup → s-home → s-card → s-noms; звуков: 822"
    ]
   },
   {
@@ -176,7 +180,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-noms, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home → s-noms; звуков: 665"
+    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick → s-noms; звуков: 769"
    ]
   },
   {
@@ -203,20 +207,6 @@
   },
   {
    "part": "/play/bfep/",
-   "lang": "es",
-   "errors": [],
-   "bad": [],
-   "fail": [],
-   "sent": [
-    "es"
-   ],
-   "notes": [
-    "автопрохождение дошло до s-reveal, итоги открыты вручную",
-    "экраны: s-setup → s-board → s-theme → s-hand → s-play → s-reveal; звуков: 734"
-   ]
-  },
-  {
-   "part": "/play/bluff/",
    "lang": "es",
    "errors": [],
    "bad": [],
@@ -226,7 +216,21 @@
    ],
    "notes": [
     "автопрохождение дошло до s-settings, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-hand → s-card → s-settings; звуков: 529"
+    "экраны: s-setup → s-hand → s-play → s-reveal → s-theme → s-settings; звуков: 730"
+   ]
+  },
+  {
+   "part": "/play/bluff/",
+   "lang": "es",
+   "errors": [],
+   "bad": [],
+   "fail": [],
+   "sent": [
+    "es"
+   ],
+   "notes": [
+    "автопрохождение дошло до s-card, итоги открыты вручную",
+    "экраны: s-board → s-home → s-setup → s-hand → s-card; звуков: 715"
    ]
   },
   {
@@ -240,7 +244,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-play, итоги открыты вручную",
-    "экраны: s-play; звуков: 462"
+    "экраны: s-settings → s-home → s-stats → s-play; звуков: 225"
    ]
   },
   {
@@ -253,8 +257,8 @@
     "es"
    ],
    "notes": [
-    "автопрохождение дошло до s-noms, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-card → s-noms; звуков: 720"
+    "автопрохождение дошло до s-settings, итоги открыты вручную",
+    "экраны: s-setup → s-card → s-home → s-noms → s-settings; звуков: 731"
    ]
   },
   {
@@ -268,7 +272,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-noms → s-home → s-hand → s-pick; звуков: 751"
+    "экраны: s-settings → s-home → s-setup → s-kcard → s-noms → s-hand → s-pick; звуков: 238"
    ]
   },
   {
@@ -303,8 +307,8 @@
     "ru"
    ],
    "notes": [
-    "автопрохождение дошло до s-board, итоги открыты вручную",
-    "экраны: s-setup → s-hand → s-play → s-reveal → s-theme → s-board; звуков: 718"
+    "автопрохождение дошло до s-reveal, итоги открыты вручную",
+    "экраны: s-setup → s-theme → s-hand → s-play → s-reveal; звуков: 757"
    ]
   },
   {
@@ -317,8 +321,8 @@
     "ru"
    ],
    "notes": [
-    "автопрохождение дошло до s-card, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-hand → s-qr → s-card; звуков: 685"
+    "автопрохождение дошло до s-qr, итоги открыты вручную",
+    "экраны: s-setup → s-home → s-hand → s-card → s-board → s-qr; звуков: 695"
    ]
   },
   {
@@ -332,7 +336,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-play, итоги открыты вручную",
-    "экраны: s-play; звуков: 463"
+    "экраны: s-play; звуков: 462"
    ]
   },
   {
@@ -345,8 +349,8 @@
     "ru"
    ],
    "notes": [
-    "автопрохождение дошло до s-card, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-card; звуков: 674"
+    "автопрохождение дошло до s-home, итоги открыты вручную",
+    "экраны: s-setup → s-card → s-home; звуков: 677"
    ]
   },
   {
@@ -359,8 +363,8 @@
     "ru"
    ],
    "notes": [
-    "автопрохождение дошло до s-noms, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick → s-noms; звуков: 703"
+    "автопрохождение дошло до s-home, итоги открыты вручную",
+    "экраны: s-settings → s-home; звуков: 514"
    ]
   },
   {
@@ -395,8 +399,8 @@
     "fr"
    ],
    "notes": [
-    "автопрохождение дошло до s-board, итоги открыты вручную",
-    "экраны: s-setup → s-theme → s-hand → s-play → s-reveal → s-board; звуков: 693"
+    "автопрохождение дошло до s-settings, итоги открыты вручную",
+    "экраны: s-setup → s-hand → s-play → s-reveal → s-theme → s-settings; звуков: 715"
    ]
   },
   {
@@ -409,8 +413,8 @@
     "fr"
    ],
    "notes": [
-    "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-hand → s-card → s-home; звуков: 697"
+    "автопрохождение дошло до s-board, итоги открыты вручную",
+    "экраны: s-setup → s-hand → s-card → s-home → s-board; звуков: 747"
    ]
   },
   {
@@ -438,7 +442,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-noms, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-card → s-noms; звуков: 965"
+    "экраны: s-setup → s-home → s-card → s-noms; звуков: 878"
    ]
   },
   {
@@ -452,7 +456,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-noms → s-home → s-settings → s-hand → s-pick; звуков: 815"
+    "экраны: s-settings → s-home → s-setup → s-kcard → s-hand → s-pick; звуков: 373"
    ]
   },
   {
@@ -487,8 +491,8 @@
     "zh"
    ],
    "notes": [
-    "автопрохождение дошло до s-reveal, итоги открыты вручную",
-    "экраны: s-setup → s-board → s-theme → s-settings → s-hand → s-play → s-reveal; звуков: 191"
+    "автопрохождение дошло до s-board, итоги открыты вручную",
+    "экраны: s-setup → s-hand → s-play → s-reveal → s-theme → s-board; звуков: 744"
    ]
   },
   {
@@ -501,8 +505,8 @@
     "zh"
    ],
    "notes": [
-    "автопрохождение дошло до s-qr, итоги открыты вручную",
-    "экраны: s-setup → s-board → s-home → s-hand → s-card → s-qr; звуков: 653"
+    "автопрохождение дошло до s-card, итоги открыты вручную",
+    "экраны: s-setup → s-board → s-home → s-settings → s-hand → s-card; звуков: 183"
    ]
   },
   {
@@ -516,7 +520,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-play, итоги открыты вручную",
-    "экраны: s-play; звуков: 462"
+    "экраны: s-settings → s-home → s-stats → s-play; звуков: 483"
    ]
   },
   {
@@ -529,8 +533,8 @@
     "zh"
    ],
    "notes": [
-    "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-card → s-home; звуков: 792"
+    "автопрохождение дошло до s-noms, итоги открыты вручную",
+    "экраны: s-setup → s-home → s-card → s-noms; звуков: 847"
    ]
   },
   {
@@ -543,8 +547,8 @@
     "zh"
    ],
    "notes": [
-    "автопрохождение дошло до s-settings, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-noms → s-hand → s-pick → s-settings; звуков: 693"
+    "автопрохождение дошло до s-pick, итоги открыты вручную",
+    "экраны: s-setup → s-kcard → s-hand → s-pick; звуков: 677"
    ]
   },
   {
