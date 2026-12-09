@@ -1,5 +1,5 @@
 {
- "offset": 631932760,
+ "offset": 631932761,
  "riddles": {
   "2026-10-31": {
    "thread": 21,
@@ -184,6 +184,12 @@
   "2026-12-08": {
    "thread": 333,
    "answer": "три",
+   "winners": [],
+   "closed": true
+  },
+  "2026-12-09": {
+   "thread": 340,
+   "answer": "дождь",
    "winners": []
   }
  },
