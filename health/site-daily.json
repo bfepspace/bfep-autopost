@@ -1,20 +1,21 @@
 {
- "at": "2026-12-13T14:53:30.417Z",
+ "at": "2026-12-14T10:42:45.142Z",
  "base": "https://bfep.space",
- "secs": 1919,
+ "secs": 1903,
  "checks": 42,
- "failed": 0,
- "ok": true,
+ "failed": 36,
+ "ok": false,
  "results": [
   {
    "part": "Главная",
    "lang": "en",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "en"
+   "fail": [
+    "Главная, лист ожидания: окно почты не на языке EN (жду «First 150 get a gift 🎁», вижу «»)",
+    "Главная: сбой проверки — locator.fill: Timeout 30000ms exceeded."
    ],
+   "sent": [],
    "notes": []
   },
   {
@@ -22,56 +23,44 @@
    "lang": "en",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "en"
+   "fail": [
+    "Игра bfep: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-reveal, итоги открыты вручную",
-    "экраны: s-setup → s-theme → s-board → s-hand → s-play → s-reveal; звуков: 736"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/bluff/",
    "lang": "en",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "en"
+   "fail": [
+    "Игра bluff: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-hand → s-card → s-home; звуков: 733"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/daily/",
    "lang": "en",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "en"
+   "fail": [
+    "Игра daily: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-play, итоги открыты вручную",
-    "экраны: s-play; звуков: 462"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/sayit/",
    "lang": "en",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "en"
+   "fail": [
+    "Игра sayit: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-settings, итоги открыты вручную",
-    "экраны: s-setup → s-card → s-noms → s-home → s-settings; звуков: 672"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/kmg/",
@@ -81,102 +70,105 @@
    "fail": [],
    "sent": [
     "en"
+   ],
+   "notes": [
+    "автопрохождение дошло до s-home, итоги открыты вручную",
+    "экраны: s-setup → s-kcard → s-hand → s-pick → s-reveal → s-home; звуков: 833"
+   ]
+  },
+  {
+   "part": "/app/ (BEEZOO Space)",
+   "lang": "en",
+   "errors": [],
+   "bad": [],
+   "fail": [
+    "Приложение, «▶ العب»: игра открылась на ar, а выбран en",
+    "Приложение, «مرّر الكلمة»: игра открылась на ar, а выбран en",
+    "Приложение, «اللوح الذكي»: игра открылась на ar, а выбран en",
+    "Приложение, «Three Clues Daily»: игра открылась на ar, а выбран en",
+    "Приложение, «Bluff Night»: игра открылась на ar, а выбран en",
+    "Приложение, «Best Fun Evening Plan!»: игра открылась на ar, а выбран en",
+    "Приложение, «Say It!»: игра открылась на ar, а выбран en",
+    "Приложение, «لفّ الزجاجة»: игра открылась на ar, а выбран en",
+    "Приложение, «نرد الحفلة»: игра открылась на ar, а выбран en",
+    "Приложение, «ذراع الحظ»: игра открылась на ar, а выбран en",
+    "Приложение, «5»: игра открылась на ar, а выбран en",
+    "Приложение, «سقوط المكعبات»: игра открылась на ar, а выбран en",
+    "Приложение, «ثعبان العسل»: игра открылась на ar, а выбран en"
+   ],
+   "sent": [],
+   "notes": [
+    "открыто карточек: 32"
+   ]
+  },
+  {
+   "part": "Главная",
+   "lang": "de",
+   "errors": [],
+   "bad": [],
+   "fail": [
+    "Главная, лист ожидания: окно почты не на языке DE (жду «Geschenk für die ersten 150 🎁», вижу «»)",
+    "Главная: сбой проверки — locator.fill: Timeout 30000ms exceeded."
+   ],
+   "sent": [],
+   "notes": []
+  },
+  {
+   "part": "/play/bfep/",
+   "lang": "de",
+   "errors": [],
+   "bad": [],
+   "fail": [
+    "Игра bfep: сбой проверки — locator.click: Timeout 5000ms exceeded."
+   ],
+   "sent": [],
+   "notes": []
+  },
+  {
+   "part": "/play/bluff/",
+   "lang": "de",
+   "errors": [],
+   "bad": [],
+   "fail": [
+    "Игра bluff: сбой проверки — locator.click: Timeout 5000ms exceeded."
+   ],
+   "sent": [],
+   "notes": []
+  },
+  {
+   "part": "/play/daily/",
+   "lang": "de",
+   "errors": [],
+   "bad": [],
+   "fail": [
+    "Игра daily: сбой проверки — locator.click: Timeout 5000ms exceeded."
+   ],
+   "sent": [],
+   "notes": []
+  },
+  {
+   "part": "/play/sayit/",
+   "lang": "de",
+   "errors": [],
+   "bad": [],
+   "fail": [
+    "Игра sayit: сбой проверки — locator.click: Timeout 5000ms exceeded."
+   ],
+   "sent": [],
+   "notes": []
+  },
+  {
+   "part": "/play/kmg/",
+   "lang": "de",
+   "errors": [],
+   "bad": [],
+   "fail": [],
+   "sent": [
+    "de"
    ],
    "notes": [
     "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 630"
-   ]
-  },
-  {
-   "part": "/app/ (BEEZOO Space)",
-   "lang": "en",
-   "errors": [],
-   "bad": [],
-   "fail": [],
-   "sent": [],
-   "notes": [
-    "открыто карточек: 25"
-   ]
-  },
-  {
-   "part": "Главная",
-   "lang": "de",
-   "errors": [],
-   "bad": [],
-   "fail": [],
-   "sent": [
-    "de"
-   ],
-   "notes": []
-  },
-  {
-   "part": "/play/bfep/",
-   "lang": "de",
-   "errors": [],
-   "bad": [],
-   "fail": [],
-   "sent": [
-    "de"
-   ],
-   "notes": [
-    "автопрохождение дошло до s-theme, итоги открыты вручную",
-    "экраны: s-setup → s-hand → s-play → s-reveal → s-theme; звуков: 737"
-   ]
-  },
-  {
-   "part": "/play/bluff/",
-   "lang": "de",
-   "errors": [],
-   "bad": [],
-   "fail": [],
-   "sent": [
-    "de"
-   ],
-   "notes": [
-    "автопрохождение дошло до s-qr, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-hand → s-card → s-talk → s-vote → s-verdict → s-round → s-qr; звуков: 714"
-   ]
-  },
-  {
-   "part": "/play/daily/",
-   "lang": "de",
-   "errors": [],
-   "bad": [],
-   "fail": [],
-   "sent": [
-    "de"
-   ],
-   "notes": [
-    "автопрохождение дошло до s-play, итоги открыты вручную",
-    "экраны: s-play; звуков: 462"
-   ]
-  },
-  {
-   "part": "/play/sayit/",
-   "lang": "de",
-   "errors": [],
-   "bad": [],
-   "fail": [],
-   "sent": [
-    "de"
-   ],
-   "notes": [
-    "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-card → s-home; звуков: 764"
-   ]
-  },
-  {
-   "part": "/play/kmg/",
-   "lang": "de",
-   "errors": [],
-   "bad": [],
-   "fail": [],
-   "sent": [
-    "de"
-   ],
-   "notes": [
-    "автопрохождение дошло до s-settings, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home → s-settings; звуков: 377"
+    "экраны: s-setup → s-home → s-settings → s-kcard → s-hand → s-pick; звуков: 666"
    ]
   },
   {
@@ -184,10 +176,24 @@
    "lang": "de",
    "errors": [],
    "bad": [],
-   "fail": [],
+   "fail": [
+    "Приложение, «▶ العب»: игра открылась на ar, а выбран de",
+    "Приложение, «مرّر الكلمة»: игра открылась на ar, а выбран de",
+    "Приложение, «اللوح الذكي»: игра открылась на ar, а выбран de",
+    "Приложение, «Three Clues Daily»: игра открылась на ar, а выбран de",
+    "Приложение, «Bluff Night»: игра открылась на ar, а выбран de",
+    "Приложение, «Best Fun Evening Plan!»: игра открылась на ar, а выбран de",
+    "Приложение, «Say It!»: игра открылась на ar, а выбран de",
+    "Приложение, «لفّ الزجاجة»: игра открылась на ar, а выбран de",
+    "Приложение, «نرد الحفلة»: игра открылась на ar, а выбран de",
+    "Приложение, «ذراع الحظ»: игра открылась на ar, а выбран de",
+    "Приложение, «5»: игра открылась на ar, а выбран de",
+    "Приложение, «سقوط المكعبات»: игра открылась на ar, а выбран de",
+    "Приложение, «ثعبان العسل»: игра открылась на ar, а выбран de"
+   ],
    "sent": [],
    "notes": [
-    "открыто карточек: 25"
+    "открыто карточек: 32"
    ]
   },
   {
@@ -195,10 +201,11 @@
    "lang": "es",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "es"
+   "fail": [
+    "Главная, лист ожидания: окно почты не на языке ES (жду «Regalo para los primeros 150 🎁», вижу «»)",
+    "Главная: сбой проверки — locator.fill: Timeout 30000ms exceeded."
    ],
+   "sent": [],
    "notes": []
   },
   {
@@ -206,56 +213,44 @@
    "lang": "es",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "es"
+   "fail": [
+    "Игра bfep: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-board, итоги открыты вручную",
-    "экраны: s-setup → s-hand → s-play → s-reveal → s-theme → s-board; звуков: 706"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/bluff/",
    "lang": "es",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "es"
+   "fail": [
+    "Игра bluff: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-board, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-hand → s-card → s-board; звуков: 753"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/daily/",
    "lang": "es",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "es"
+   "fail": [
+    "Игра daily: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-play, итоги открыты вручную",
-    "экраны: s-play; звуков: 462"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/sayit/",
    "lang": "es",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "es"
+   "fail": [
+    "Игра sayit: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-card → s-noms → s-home; звуков: 898"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/kmg/",
@@ -267,8 +262,8 @@
     "es"
    ],
    "notes": [
-    "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-settings → s-home → s-setup → s-kcard → s-noms → s-hand → s-pick; звуков: 434"
+    "автопрохождение дошло до s-home, итоги открыты вручную",
+    "экраны: s-setup → s-kcard → s-hand → s-noms → s-pick → s-home; звуков: 838"
    ]
   },
   {
@@ -276,10 +271,24 @@
    "lang": "es",
    "errors": [],
    "bad": [],
-   "fail": [],
+   "fail": [
+    "Приложение, «▶ العب»: игра открылась на ar, а выбран es",
+    "Приложение, «مرّر الكلمة»: игра открылась на ar, а выбран es",
+    "Приложение, «اللوح الذكي»: игра открылась на ar, а выбран es",
+    "Приложение, «Three Clues Daily»: игра открылась на ar, а выбран es",
+    "Приложение, «Bluff Night»: игра открылась на ar, а выбран es",
+    "Приложение, «Best Fun Evening Plan!»: игра открылась на ar, а выбран es",
+    "Приложение, «Say It!»: игра открылась на ar, а выбран es",
+    "Приложение, «لفّ الزجاجة»: игра открылась на ar, а выбран es",
+    "Приложение, «نرد الحفلة»: игра открылась на ar, а выбран es",
+    "Приложение, «ذراع الحظ»: игра открылась на ar, а выбран es",
+    "Приложение, «5»: игра открылась на ar, а выбран es",
+    "Приложение, «سقوط المكعبات»: игра открылась на ar, а выбран es",
+    "Приложение, «ثعبان العسل»: игра открылась на ar, а выбран es"
+   ],
    "sent": [],
    "notes": [
-    "открыто карточек: 25"
+    "открыто карточек: 32"
    ]
   },
   {
@@ -287,10 +296,11 @@
    "lang": "ru",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "ru"
+   "fail": [
+    "Главная, лист ожидания: окно почты не на языке RU (жду «Подарок первым 150 🎁», вижу «»)",
+    "Главная: сбой проверки — locator.fill: Timeout 30000ms exceeded."
    ],
+   "sent": [],
    "notes": []
   },
   {
@@ -298,56 +308,44 @@
    "lang": "ru",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "ru"
+   "fail": [
+    "Игра bfep: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-reveal, итоги открыты вручную",
-    "экраны: s-setup → s-theme → s-hand → s-play → s-reveal; звуков: 725"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/bluff/",
    "lang": "ru",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "ru"
+   "fail": [
+    "Игра bluff: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-hand → s-card → s-talk → s-vote → s-verdict → s-round → s-home; звуков: 726"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/daily/",
    "lang": "ru",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "ru"
+   "fail": [
+    "Игра daily: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-play, итоги открыты вручную",
-    "экраны: s-settings → s-home → s-play; звуков: 201"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/sayit/",
    "lang": "ru",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "ru"
+   "fail": [
+    "Игра sayit: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-card → s-noms → s-home; звуков: 803"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/kmg/",
@@ -360,7 +358,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 554"
+    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 637"
    ]
   },
   {
@@ -368,10 +366,24 @@
    "lang": "ru",
    "errors": [],
    "bad": [],
-   "fail": [],
+   "fail": [
+    "Приложение, «▶ العب»: игра открылась на ar, а выбран ru",
+    "Приложение, «مرّر الكلمة»: игра открылась на ar, а выбран ru",
+    "Приложение, «اللوح الذكي»: игра открылась на ar, а выбран ru",
+    "Приложение, «Three Clues Daily»: игра открылась на ar, а выбран ru",
+    "Приложение, «Bluff Night»: игра открылась на ar, а выбран ru",
+    "Приложение, «Best Fun Evening Plan!»: игра открылась на ar, а выбран ru",
+    "Приложение, «Say It!»: игра открылась на ar, а выбран ru",
+    "Приложение, «لفّ الزجاجة»: игра открылась на ar, а выбран ru",
+    "Приложение, «نرد الحفلة»: игра открылась на ar, а выбран ru",
+    "Приложение, «ذراع الحظ»: игра открылась на ar, а выбран ru",
+    "Приложение, «5»: игра открылась на ar, а выбран ru",
+    "Приложение, «سقوط المكعبات»: игра открылась на ar, а выбран ru",
+    "Приложение, «ثعبان العسل»: игра открылась на ar, а выбран ru"
+   ],
    "sent": [],
    "notes": [
-    "открыто карточек: 25"
+    "открыто карточек: 32"
    ]
   },
   {
@@ -379,10 +391,11 @@
    "lang": "fr",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "fr"
+   "fail": [
+    "Главная, лист ожидания: окно почты не на языке FR (жду «Un cadeau pour les 150 premiers 🎁», вижу «»)",
+    "Главная: сбой проверки — locator.fill: Timeout 30000ms exceeded."
    ],
+   "sent": [],
    "notes": []
   },
   {
@@ -390,57 +403,44 @@
    "lang": "fr",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "fr"
+   "fail": [
+    "Игра bfep: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-board, итоги открыты вручную",
-    "экраны: s-setup → s-theme → s-hand → s-play → s-reveal → s-board; звуков: 737",
-    "после итогов игра сама ушла на s-reveal — итоги открыты повторно"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/bluff/",
    "lang": "fr",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "fr"
+   "fail": [
+    "Игра bluff: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-round, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-hand → s-card → s-talk → s-vote → s-verdict → s-round; звуков: 680"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/daily/",
    "lang": "fr",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "fr"
+   "fail": [
+    "Игра daily: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-play, итоги открыты вручную",
-    "экраны: s-play; звуков: 462"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/sayit/",
    "lang": "fr",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "fr"
+   "fail": [
+    "Игра sayit: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-noms, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-card → s-noms; звуков: 809"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/kmg/",
@@ -453,7 +453,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-settings → s-home → s-setup → s-kcard → s-hand → s-pick; звуков: 298"
+    "экраны: s-setup → s-home → s-kcard → s-noms → s-hand → s-pick; звуков: 668"
    ]
   },
   {
@@ -461,10 +461,24 @@
    "lang": "fr",
    "errors": [],
    "bad": [],
-   "fail": [],
+   "fail": [
+    "Приложение, «▶ العب»: игра открылась на ar, а выбран fr",
+    "Приложение, «مرّر الكلمة»: игра открылась на ar, а выбран fr",
+    "Приложение, «اللوح الذكي»: игра открылась на ar, а выбран fr",
+    "Приложение, «Three Clues Daily»: игра открылась на ar, а выбран fr",
+    "Приложение, «Bluff Night»: игра открылась на ar, а выбран fr",
+    "Приложение, «Best Fun Evening Plan!»: игра открылась на ar, а выбран fr",
+    "Приложение, «Say It!»: игра открылась на ar, а выбран fr",
+    "Приложение, «لفّ الزجاجة»: игра открылась на ar, а выбран fr",
+    "Приложение, «نرد الحفلة»: игра открылась на ar, а выбран fr",
+    "Приложение, «ذراع الحظ»: игра открылась на ar, а выбран fr",
+    "Приложение, «5»: игра открылась на ar, а выбран fr",
+    "Приложение, «سقوط المكعبات»: игра открылась на ar, а выбран fr",
+    "Приложение, «ثعبان العسل»: игра открылась на ar, а выбран fr"
+   ],
    "sent": [],
    "notes": [
-    "открыто карточек: 25"
+    "открыто карточек: 32"
    ]
   },
   {
@@ -472,10 +486,10 @@
    "lang": "zh",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "zh"
+   "fail": [
+    "Главная: сбой проверки — locator.click: Timeout 30000ms exceeded."
    ],
+   "sent": [],
    "notes": []
   },
   {
@@ -483,56 +497,44 @@
    "lang": "zh",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "zh"
+   "fail": [
+    "Игра bfep: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-settings, итоги открыты вручную",
-    "экраны: s-board → s-theme → s-setup → s-hand → s-play → s-reveal → s-settings; звуков: 549"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/bluff/",
    "lang": "zh",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "zh"
+   "fail": [
+    "Игра bluff: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-hand → s-card → s-home; звуков: 709"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/daily/",
    "lang": "zh",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "zh"
+   "fail": [
+    "Игра daily: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-play, итоги открыты вручную",
-    "экраны: s-play; звуков: 462"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/sayit/",
    "lang": "zh",
    "errors": [],
    "bad": [],
-   "fail": [],
-   "sent": [
-    "zh"
+   "fail": [
+    "Игра sayit: сбой проверки — locator.click: Timeout 5000ms exceeded."
    ],
-   "notes": [
-    "автопрохождение дошло до s-noms, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-card → s-noms; звуков: 693"
-   ]
+   "sent": [],
+   "notes": []
   },
   {
    "part": "/play/kmg/",
@@ -545,7 +547,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home; звуков: 628"
+    "экраны: s-setup → s-kcard → s-hand → s-noms → s-pick → s-home; звуков: 697"
    ]
   },
   {
@@ -553,10 +555,24 @@
    "lang": "zh",
    "errors": [],
    "bad": [],
-   "fail": [],
+   "fail": [
+    "Приложение, «▶ العب»: игра открылась на ar, а выбран zh",
+    "Приложение, «مرّر الكلمة»: игра открылась на ar, а выбран zh",
+    "Приложение, «اللوح الذكي»: игра открылась на ar, а выбран zh",
+    "Приложение, «Three Clues Daily»: игра открылась на ar, а выбран zh",
+    "Приложение, «Bluff Night»: игра открылась на ar, а выбран zh",
+    "Приложение, «Best Fun Evening Plan!»: игра открылась на ar, а выбран zh",
+    "Приложение, «Say It!»: игра открылась на ar, а выбран zh",
+    "Приложение, «لفّ الزجاجة»: игра открылась на ar, а выбран zh",
+    "Приложение, «نرد الحفلة»: игра открылась на ar, а выбран zh",
+    "Приложение, «ذراع الحظ»: игра открылась на ar, а выбран zh",
+    "Приложение, «5»: игра открылась на ar, а выбран zh",
+    "Приложение, «سقوط المكعبات»: игра открылась на ar, а выбран zh",
+    "Приложение, «ثعبان العسل»: игра открылась на ar, а выбран zh"
+   ],
    "sent": [],
    "notes": [
-    "открыто карточек: 25"
+    "открыто карточек: 32"
    ]
   }
  ]
