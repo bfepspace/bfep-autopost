@@ -1,7 +1,7 @@
 {
- "at": "2026-12-16T10:30:27.845Z",
+ "at": "2026-12-16T12:45:15.949Z",
  "base": "https://bfep.space",
- "secs": 1922,
+ "secs": 1875,
  "checks": 42,
  "failed": 36,
  "ok": false,
@@ -73,7 +73,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 619"
+    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 659"
    ]
   },
   {
@@ -167,8 +167,8 @@
     "de"
    ],
    "notes": [
-    "автопрохождение дошло до s-settings, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick → s-settings; звуков: 625"
+    "автопрохождение дошло до s-pick, итоги открыты вручную",
+    "экраны: s-setup → s-home → s-kcard → s-noms → s-hand → s-pick; звуков: 747"
    ]
   },
   {
@@ -263,7 +263,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home; звуков: 664"
+    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home; звуков: 605"
    ]
   },
   {
@@ -358,7 +358,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-noms → s-hand → s-pick → s-home; звуков: 659"
+    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home; звуков: 608"
    ]
   },
   {
@@ -452,8 +452,8 @@
     "fr"
    ],
    "notes": [
-    "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-hand → s-pick; звуков: 608"
+    "автопрохождение дошло до s-home, итоги открыты вручную",
+    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home; звуков: 662"
    ]
   },
   {
@@ -546,8 +546,8 @@
     "zh"
    ],
    "notes": [
-    "автопрохождение дошло до s-noms, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-settings → s-kcard → s-hand → s-pick → s-noms; звуков: 775"
+    "автопрохождение дошло до s-pick, итоги открыты вручную",
+    "экраны: s-setup → s-kcard → s-home → s-hand → s-pick; звуков: 597"
    ]
   },
   {
