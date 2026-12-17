@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-14T09:09:08+00:00",
+ "checked_at": "2026-12-17T01:35:49+00:00",
  "counts": {
   "fail": 4,
-  "warn": 6,
-  "ok": 66
+  "warn": 5,
+  "ok": 67
  },
  "results": [
   {
@@ -34,7 +34,7 @@
    "area": "Автопостинг",
    "name": "Discord: всё вышло вовремя",
    "status": "warn",
-   "detail": " пропущены за неделю: dc-ser-FAM-03, dc-ser-GJ-03, dc-ser-N1-03"
+   "detail": " пропущены за неделю: dc-ser-N1-03"
   },
   {
    "area": "Автопостинг",
@@ -61,14 +61,8 @@
    "detail": "последний пост 16.12"
   },
   {
-   "area": "Домены",
-   "name": "Регистрация beezoospace.com",
-   "status": "warn",
-   "detail": "The read operation timed out"
-  },
-  {
    "area": "Автопостинг",
-   "name": "Discord: файлы на 14 дней (1 постов)",
+   "name": "Discord: файлы на 14 дней (0 постов)",
    "status": "ok",
    "detail": ""
   },
@@ -92,7 +86,7 @@
   },
   {
    "area": "Автопостинг",
-   "name": "Telegram: файлы на 14 дней (1 постов)",
+   "name": "Telegram: файлы на 14 дней (0 постов)",
    "status": "ok",
    "detail": ""
   },
@@ -104,7 +98,7 @@
   },
   {
    "area": "Автопостинг",
-   "name": "X: файлы на 14 дней (1 постов)",
+   "name": "X: файлы на 14 дней (0 постов)",
    "status": "ok",
    "detail": ""
   },
@@ -118,7 +112,7 @@
    "area": "Автопостинг",
    "name": "Робот публикаций работает",
    "status": "ok",
-   "detail": "последний запуск 14.12 08:42 UTC, сбоев из 5: 0"
+   "detail": "последний запуск 16.12 22:26 UTC, сбоев из 5: 0"
   },
   {
    "area": "Автопостинг",
@@ -142,79 +136,85 @@
    "area": "Вид с телефона",
    "name": "Игра /play/bluff/ [en]",
    "status": "ok",
-   "detail": "0.4 с"
+   "detail": "0.6 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Игра /play/daily/ [en]",
    "status": "ok",
-   "detail": "0.5 с"
+   "detail": "0.7 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Игра /play/kmg/ [en]",
    "status": "ok",
-   "detail": "0.6 с"
+   "detail": "0.7 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Игра /play/sayit/ [en]",
    "status": "ok",
-   "detail": "0.4 с"
+   "detail": "0.6 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Приложение в браузере [en]",
    "status": "ok",
-   "detail": "0.3 с"
+   "detail": "0.5 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Умная ссылка /bfep/ [en]",
    "status": "ok",
-   "detail": "0.4 с"
+   "detail": "0.6 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Умная ссылка /bluff/ [en]",
    "status": "ok",
-   "detail": "0.5 с"
+   "detail": "0.8 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Умная ссылка /daily/ [en]",
    "status": "ok",
-   "detail": "0.4 с"
+   "detail": "0.6 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Умная ссылка /kmg/ [en]",
    "status": "ok",
-   "detail": "0.5 с"
+   "detail": "0.6 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Умная ссылка /sayit/ [en]",
    "status": "ok",
-   "detail": "0.6 с"
+   "detail": "0.5 с"
   },
   {
    "area": "Домены",
    "name": "SSL bfep.space",
    "status": "ok",
-   "detail": "ещё 71 дн."
+   "detail": "ещё 68 дн."
   },
   {
    "area": "Домены",
    "name": "Регистрация beezoo.space",
    "status": "ok",
-   "detail": "до 05.11.2027, ещё 326 дн."
+   "detail": "до 05.11.2027, ещё 323 дн."
+  },
+  {
+   "area": "Домены",
+   "name": "Регистрация beezoospace.com",
+   "status": "ok",
+   "detail": "до 05.11.2027, ещё 323 дн."
   },
   {
    "area": "Домены",
    "name": "Регистрация bfep.space",
    "status": "ok",
-   "detail": "до 18.09.2027, ещё 278 дн."
+   "detail": "до 18.09.2027, ещё 275 дн."
   },
   {
    "area": "Игры",
