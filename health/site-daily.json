@@ -1,7 +1,7 @@
 {
- "at": "2026-12-18T06:58:48.137Z",
+ "at": "2026-12-19T02:06:55.809Z",
  "base": "https://bfep.space",
- "secs": 1896,
+ "secs": 1897,
  "checks": 42,
  "failed": 36,
  "ok": false,
@@ -72,8 +72,8 @@
     "en"
    ],
    "notes": [
-    "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 656"
+    "автопрохождение дошло до s-settings, итоги открыты вручную",
+    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home → s-settings; звуков: 470"
    ]
   },
   {
@@ -168,7 +168,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 569"
+    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 600"
    ]
   },
   {
@@ -263,7 +263,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-settings, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick → s-noms → s-settings; звуков: 685"
+    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home → s-settings; звуков: 421"
    ]
   },
   {
@@ -358,7 +358,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-noms, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home → s-settings → s-noms; звуков: 476"
+    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick → s-noms; звуков: 814"
    ]
   },
   {
@@ -452,8 +452,8 @@
     "fr"
    ],
    "notes": [
-    "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-settings → s-kcard → s-hand → s-pick; звуков: 621"
+    "автопрохождение дошло до s-noms, итоги открыты вручную",
+    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick → s-noms; звуков: 715"
    ]
   },
   {
@@ -547,7 +547,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 627"
+    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 655"
    ]
   },
   {
