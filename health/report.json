@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-17T01:35:49+00:00",
+ "checked_at": "2026-12-20T23:49:30+00:00",
  "counts": {
   "fail": 4,
-  "warn": 5,
-  "ok": 67
+  "warn": 4,
+  "ok": 68
  },
  "results": [
   {
@@ -32,12 +32,6 @@
   },
   {
    "area": "Автопостинг",
-   "name": "Discord: всё вышло вовремя",
-   "status": "warn",
-   "detail": " пропущены за неделю: dc-ser-N1-03"
-  },
-  {
-   "area": "Автопостинг",
    "name": "Discord: запас контента",
    "status": "warn",
    "detail": "последний пост 16.12"
@@ -59,6 +53,12 @@
    "name": "X: запас контента",
    "status": "warn",
    "detail": "последний пост 16.12"
+  },
+  {
+   "area": "Автопостинг",
+   "name": "Discord: всё вышло вовремя",
+   "status": "ok",
+   "detail": ""
   },
   {
    "area": "Автопостинг",
@@ -112,7 +112,7 @@
    "area": "Автопостинг",
    "name": "Робот публикаций работает",
    "status": "ok",
-   "detail": "последний запуск 16.12 22:26 UTC, сбоев из 5: 0"
+   "detail": "последний запуск 20.12 23:19 UTC, сбоев из 5: 0"
   },
   {
    "area": "Автопостинг",
@@ -136,43 +136,43 @@
    "area": "Вид с телефона",
    "name": "Игра /play/bluff/ [en]",
    "status": "ok",
-   "detail": "0.6 с"
+   "detail": "0.5 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Игра /play/daily/ [en]",
    "status": "ok",
-   "detail": "0.7 с"
+   "detail": "0.5 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Игра /play/kmg/ [en]",
    "status": "ok",
-   "detail": "0.7 с"
+   "detail": "0.8 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Игра /play/sayit/ [en]",
    "status": "ok",
-   "detail": "0.6 с"
+   "detail": "0.5 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Приложение в браузере [en]",
    "status": "ok",
-   "detail": "0.5 с"
+   "detail": "0.4 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Умная ссылка /bfep/ [en]",
    "status": "ok",
-   "detail": "0.6 с"
+   "detail": "0.5 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Умная ссылка /bluff/ [en]",
    "status": "ok",
-   "detail": "0.8 с"
+   "detail": "0.5 с"
   },
   {
    "area": "Вид с телефона",
@@ -184,37 +184,37 @@
    "area": "Вид с телефона",
    "name": "Умная ссылка /kmg/ [en]",
    "status": "ok",
-   "detail": "0.6 с"
+   "detail": "0.5 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Умная ссылка /sayit/ [en]",
    "status": "ok",
-   "detail": "0.5 с"
+   "detail": "0.6 с"
   },
   {
    "area": "Домены",
    "name": "SSL bfep.space",
    "status": "ok",
-   "detail": "ещё 68 дн."
+   "detail": "ещё 64 дн."
   },
   {
    "area": "Домены",
    "name": "Регистрация beezoo.space",
    "status": "ok",
-   "detail": "до 05.11.2027, ещё 323 дн."
+   "detail": "до 05.11.2027, ещё 319 дн."
   },
   {
    "area": "Домены",
    "name": "Регистрация beezoospace.com",
    "status": "ok",
-   "detail": "до 05.11.2027, ещё 323 дн."
+   "detail": "до 05.11.2027, ещё 319 дн."
   },
   {
    "area": "Домены",
    "name": "Регистрация bfep.space",
    "status": "ok",
-   "detail": "до 18.09.2027, ещё 275 дн."
+   "detail": "до 18.09.2027, ещё 271 дн."
   },
   {
    "area": "Игры",
