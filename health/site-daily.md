@@ -1,4 +1,4 @@
-# Ежедневная проверка сайта 2026-12-21 02:03 UTC
+# Ежедневная проверка сайта 2026-12-21 07:37 UTC
 
 ❌ Найдено проблем: 113 в 36 из 42 проверок
 
@@ -193,40 +193,40 @@
 - ❌ /play/bluff/ EN
 - ❌ /play/daily/ EN
 - ❌ /play/sayit/ EN
-- ✅ /play/kmg/ EN — автопрохождение дошло до s-home, итоги открыты вручную; экраны: s-setup → s-kcard → s-hand → s-pick → s-home; звуков: 736
+- ✅ /play/kmg/ EN — автопрохождение дошло до s-home, итоги открыты вручную; экраны: s-setup → s-kcard → s-hand → s-pick → s-home; звуков: 594
 - ❌ /app/ (BEEZOO Space) EN — открыто карточек: 32
 - ❌ Главная DE
 - ❌ /play/bfep/ DE
 - ❌ /play/bluff/ DE
 - ❌ /play/daily/ DE
 - ❌ /play/sayit/ DE
-- ✅ /play/kmg/ DE — автопрохождение дошло до s-pick, итоги открыты вручную; экраны: s-setup → s-kcard → s-home → s-hand → s-pick; звуков: 655
+- ✅ /play/kmg/ DE — автопрохождение дошло до s-pick, итоги открыты вручную; экраны: s-settings → s-home → s-setup → s-kcard → s-hand → s-pick; звуков: 616
 - ❌ /app/ (BEEZOO Space) DE — открыто карточек: 32
 - ❌ Главная ES
 - ❌ /play/bfep/ ES
 - ❌ /play/bluff/ ES
 - ❌ /play/daily/ ES
 - ❌ /play/sayit/ ES
-- ✅ /play/kmg/ ES — автопрохождение дошло до s-pick, итоги открыты вручную; экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 553
+- ✅ /play/kmg/ ES — автопрохождение дошло до s-pick, итоги открыты вручную; экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 657
 - ❌ /app/ (BEEZOO Space) ES — открыто карточек: 32
 - ❌ Главная RU
 - ❌ /play/bfep/ RU
 - ❌ /play/bluff/ RU
 - ❌ /play/daily/ RU
 - ❌ /play/sayit/ RU
-- ✅ /play/kmg/ RU — автопрохождение дошло до s-noms, итоги открыты вручную; экраны: s-setup → s-kcard → s-hand → s-pick → s-home → s-noms; звуков: 719
+- ✅ /play/kmg/ RU — автопрохождение дошло до s-pick, итоги открыты вручную; экраны: s-setup → s-home → s-settings → s-kcard → s-hand → s-pick; звуков: 628
 - ❌ /app/ (BEEZOO Space) RU — открыто карточек: 32
 - ❌ Главная FR
 - ❌ /play/bfep/ FR
 - ❌ /play/bluff/ FR
 - ❌ /play/daily/ FR
 - ❌ /play/sayit/ FR
-- ✅ /play/kmg/ FR — автопрохождение дошло до s-pick, итоги открыты вручную; экраны: s-setup → s-kcard → s-home → s-hand → s-pick; звуков: 697
+- ✅ /play/kmg/ FR — автопрохождение дошло до s-pick, итоги открыты вручную; экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 600
 - ❌ /app/ (BEEZOO Space) FR — открыто карточек: 32
 - ❌ Главная ZH
 - ❌ /play/bfep/ ZH
 - ❌ /play/bluff/ ZH
 - ❌ /play/daily/ ZH
 - ❌ /play/sayit/ ZH
-- ✅ /play/kmg/ ZH — автопрохождение дошло до s-settings, итоги открыты вручную; экраны: s-setup → s-kcard → s-hand → s-pick → s-home → s-settings; звуков: 387
+- ✅ /play/kmg/ ZH — автопрохождение дошло до s-noms, итоги открыты вручную; экраны: s-setup → s-kcard → s-home → s-hand → s-pick → s-noms; звуков: 706
 - ❌ /app/ (BEEZOO Space) ZH — открыто карточек: 32

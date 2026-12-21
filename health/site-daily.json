@@ -1,7 +1,7 @@
 {
- "at": "2026-12-21T02:03:28.278Z",
+ "at": "2026-12-21T07:37:29.002Z",
  "base": "https://bfep.space",
- "secs": 1914,
+ "secs": 1883,
  "checks": 42,
  "failed": 36,
  "ok": false,
@@ -73,7 +73,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home; звуков: 736"
+    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home; звуков: 594"
    ]
   },
   {
@@ -168,7 +168,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-home → s-hand → s-pick; звуков: 655"
+    "экраны: s-settings → s-home → s-setup → s-kcard → s-hand → s-pick; звуков: 616"
    ]
   },
   {
@@ -263,7 +263,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 553"
+    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 657"
    ]
   },
   {
@@ -357,8 +357,8 @@
     "ru"
    ],
    "notes": [
-    "автопрохождение дошло до s-noms, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home → s-noms; звуков: 719"
+    "автопрохождение дошло до s-pick, итоги открыты вручную",
+    "экраны: s-setup → s-home → s-settings → s-kcard → s-hand → s-pick; звуков: 628"
    ]
   },
   {
@@ -453,7 +453,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-home → s-hand → s-pick; звуков: 697"
+    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 600"
    ]
   },
   {
@@ -546,8 +546,8 @@
     "zh"
    ],
    "notes": [
-    "автопрохождение дошло до s-settings, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home → s-settings; звуков: 387"
+    "автопрохождение дошло до s-noms, итоги открыты вручную",
+    "экраны: s-setup → s-kcard → s-home → s-hand → s-pick → s-noms; звуков: 706"
    ]
   },
   {
