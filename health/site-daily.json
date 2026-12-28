@@ -1,7 +1,7 @@
 {
- "at": "2026-12-28T02:53:24.876Z",
+ "at": "2026-12-28T08:29:20.162Z",
  "base": "https://bfep.space",
- "secs": 1927,
+ "secs": 1924,
  "checks": 42,
  "failed": 36,
  "ok": false,
@@ -72,8 +72,8 @@
     "en"
    ],
    "notes": [
-    "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-noms → s-hand → s-pick; звуков: 700"
+    "автопрохождение дошло до s-noms, итоги открыты вручную",
+    "экраны: s-setup → s-home → s-settings → s-kcard → s-hand → s-noms; звуков: 564"
    ]
   },
   {
@@ -167,8 +167,8 @@
     "de"
    ],
    "notes": [
-    "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home; звуков: 666"
+    "автопрохождение дошло до s-noms, итоги открыты вручную",
+    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home → s-settings → s-noms; звуков: 722"
    ]
   },
   {
@@ -263,7 +263,7 @@
    ],
    "notes": [
     "автопрохождение дошло до s-noms, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick → s-noms; звуков: 702"
+    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick → s-noms; звуков: 720"
    ]
   },
   {
@@ -357,8 +357,8 @@
     "ru"
    ],
    "notes": [
-    "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 612"
+    "автопрохождение дошло до s-noms, итоги открыты вручную",
+    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick → s-noms; звуков: 700"
    ]
   },
   {
@@ -452,8 +452,8 @@
     "fr"
    ],
    "notes": [
-    "автопрохождение дошло до s-home, итоги открыты вручную",
-    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home; звуков: 650"
+    "автопрохождение дошло до s-pick, итоги открыты вручную",
+    "экраны: s-setup → s-home → s-settings → s-kcard → s-noms → s-hand → s-pick; звуков: 793"
    ]
   },
   {
@@ -546,8 +546,8 @@
     "zh"
    ],
    "notes": [
-    "автопрохождение дошло до s-pick, итоги открыты вручную",
-    "экраны: s-setup → s-home → s-kcard → s-hand → s-pick; звуков: 609"
+    "автопрохождение дошло до s-home, итоги открыты вручную",
+    "экраны: s-setup → s-kcard → s-hand → s-pick → s-home; звуков: 574"
    ]
   },
   {
