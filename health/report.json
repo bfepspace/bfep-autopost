@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T00:43:56+00:00",
+ "checked_at": "2026-12-28T00:14:36+00:00",
  "counts": {
   "fail": 4,
   "warn": 4,
@@ -112,7 +112,7 @@
    "area": "Автопостинг",
    "name": "Робот публикаций работает",
    "status": "ok",
-   "detail": "последний запуск 23.12 21:03 UTC, сбоев из 5: 0"
+   "detail": "последний запуск 27.12 22:02 UTC, сбоев из 5: 0"
   },
   {
    "area": "Автопостинг",
@@ -130,49 +130,49 @@
    "area": "Вид с телефона",
    "name": "Игра /play/bfep/ [en]",
    "status": "ok",
-   "detail": "0.5 с"
+   "detail": "0.6 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Игра /play/bluff/ [en]",
    "status": "ok",
-   "detail": "0.5 с"
+   "detail": "0.7 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Игра /play/daily/ [en]",
    "status": "ok",
-   "detail": "0.5 с"
+   "detail": "0.7 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Игра /play/kmg/ [en]",
    "status": "ok",
-   "detail": "0.7 с"
+   "detail": "0.8 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Игра /play/sayit/ [en]",
    "status": "ok",
-   "detail": "0.5 с"
+   "detail": "0.6 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Приложение в браузере [en]",
    "status": "ok",
-   "detail": "0.4 с"
+   "detail": "0.5 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Умная ссылка /bfep/ [en]",
    "status": "ok",
-   "detail": "0.5 с"
+   "detail": "0.6 с"
   },
   {
    "area": "Вид с телефона",
    "name": "Умная ссылка /bluff/ [en]",
    "status": "ok",
-   "detail": "0.5 с"
+   "detail": "0.6 с"
   },
   {
    "area": "Вид с телефона",
@@ -196,25 +196,25 @@
    "area": "Домены",
    "name": "SSL bfep.space",
    "status": "ok",
-   "detail": "ещё 61 дн."
+   "detail": "ещё 57 дн."
   },
   {
    "area": "Домены",
    "name": "Регистрация beezoo.space",
    "status": "ok",
-   "detail": "до 05.11.2027, ещё 316 дн."
+   "detail": "до 05.11.2027, ещё 312 дн."
   },
   {
    "area": "Домены",
    "name": "Регистрация beezoospace.com",
    "status": "ok",
-   "detail": "до 05.11.2027, ещё 316 дн."
+   "detail": "до 05.11.2027, ещё 312 дн."
   },
   {
    "area": "Домены",
    "name": "Регистрация bfep.space",
    "status": "ok",
-   "detail": "до 18.09.2027, ещё 268 дн."
+   "detail": "до 18.09.2027, ещё 264 дн."
   },
   {
    "area": "Игры",
